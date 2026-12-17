@@ -4,6 +4,8 @@
 
 **[下载 Windows x64 替换包](https://github.com/lulalaemmm/CodexPlusPlus-Custom/releases/download/v2.9.13-custom.1/CodexPlusPlus-Custom-2.9.13-win-x64.zip)** · [SHA-256 校验值](SHA256SUMS.txt)
 
+**[下载完整程序包](https://github.com/lulalaemmm/CodexPlusPlus-Custom/releases/download/v2.9.13-custom.1/CodexPlusPlus-Custom-2.9.13-win-x64-full.zip)**：解压整个文件夹，双击 `codex-plus-plus.exe`。与替换包的主程序相同，不含安装器和 Codex 客户端。程序仍读取当前用户配置。
+
 ## 替换与回退
 
 1. 确认已安装 Windows x64 版 Codex++ **2.9.13**。其他版本未验证。等待任务结束，从系统托盘彻底退出 Codex++。

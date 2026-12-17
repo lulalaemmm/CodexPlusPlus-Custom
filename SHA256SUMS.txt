@@ -1,3 +1,4 @@
 3b926b7b0e44e8eae7f392e008b40090a1571364d65f3f790d5b916886cfceb1  CodexPlusPlus-Custom-2.9.13-win-x64.zip
 de9d094cab5946e89675f142b918f3f084ec2ba2a0718f6d31c6ec57c3550d61  codex-plus-plus.exe
 7400cf3f7df90367a432a4c0f0049bbbce87cda07099fe4bcd644e4a1c5c6e8b  custom.patch
+fb76f73b6398183997213e0aad4efaf1415f055b8eb48ba060d7455ec1d43008  CodexPlusPlus-Custom-2.9.13-win-x64-full.zip
